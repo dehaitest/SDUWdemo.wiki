@@ -3,5 +3,5 @@
 2. Don't be shy
 
 ## What we don't expect
-1. Cheating
-2. Follow the herd
+1. Follow the herd
+2. No feedback
